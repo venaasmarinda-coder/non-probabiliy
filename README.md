@@ -67,12 +67,14 @@ Uji validitas dilakukan untuk mengetahui apakah setiap item pertanyaan pada kues
 | P7   | 0,211    | 0,355   | Tidak Valid |
 | P8   | 0,372    | 0,355   | Valid       |
 | P9   | 0,583    | 0,355   | Valid       |
+
 Berdasarkan hasil uji validitas diatas, diperoleh bahwa (pertanyaan 1,p2,p3,p4,p5,p6,p7,p8 dan p9) terdapat pertanyaan yang valid dan tidak valid, pertanyaan valid terdapat pada pertanyaan 1, p2, p3,p4,p5,p8 dan p9, sedangkan p6 dan p7 tidak valid.
 ## 2. Uji Reliabilitas
 Uji reliabilitas dilakukan untuk mengetahui tingkat konsistensi instrumen penelitian. Pengujian dilakukan menggunakan metode Cronbach’s Alpha terhadap item pertanyaan yang valid. Berdasarkan penelitian ini, sudah ditemukan ada pertanyaan yang tidak valid, oleh karena itu pertanyaan tersebut tidak di uji lagi secara reabilitas. Berikut ini hasil dari uji reabilitas:
 | Cronbach’s Alpha | N of Items |
 | ---------------- | ---------- |
 | 0,802            | 7          |
+
 Berdasarkan hasil uji reliabilitas, diperoleh nilai Cronbach’s Alpha sebesar 0,802. Nilai tersebut lebih besar dari 0,70 sehingga instrumen penelitian dinyatakan reliabel. Dengan demikian, kuesioner yang digunakan memiliki tingkat konsistensi yang baik dan dapat digunakan untuk analisis selanjutnya.
 ## Analisis Deskriptif antara prodi dengan jenis kendaraan
 | Program Studi | Frequency | Percent | Valid Percent | Cumulative Percent |
